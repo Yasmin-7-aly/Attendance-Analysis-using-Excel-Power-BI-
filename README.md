@@ -65,8 +65,9 @@ This solution makes it very easy for the end-user:
 
 ## 📸 Screenshots  
 
+
 ### Power BI Dashboard  
-![Power BI Dashboard](Attendance Report.png)  
+![Power BI Dashboard](https://github.com/Yasmin-7-aly/Attendance-Analysis-using-Excel-Power-BI-/blob/main/Attendance%20Report.png)
 
 ---
 
