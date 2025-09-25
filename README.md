@@ -66,7 +66,7 @@ This solution makes it very easy for the end-user:
 ## 📸 Screenshots  
 
 ### Power BI Dashboard  
-![Power BI Dashboard](https://github.com/username/repo-name/blob/main/screenshots/powerbi-dashboard.png)  
+![Power BI Dashboard](Attendance Report.png)  
 
 ---
 
